@@ -1,0 +1,1097 @@
+{
+ "params": {
+  "mask_deg": 25.0,
+  "E0_db": 14.0,
+  "rules": [
+   "highest",
+   "maxsnr",
+   "random",
+   "lowest",
+   "longestvis"
+  ],
+  "dt_s": 10.0,
+  "nt": 8640,
+  "h_ref_km": 550.0,
+  "p_grid_percent": [
+   0.001,
+   0.002,
+   0.005,
+   0.01,
+   0.02,
+   0.05,
+   0.1,
+   0.2,
+   0.5,
+   1.0,
+   2.0,
+   5.0,
+   10.0,
+   20.0,
+   50.0
+  ]
+ },
+ "sites": {
+  "Basrah": {
+   "rules": {
+    "highest": {
+     "el_median": 77.58442687988281,
+     "el_p05": 65.78424072265625,
+     "range_median_km": 487.74853515625,
+     "range_p95_km": 533.344482421875,
+     "handovers_per_h": 139.41666666666666,
+     "eta_clear": 4.112503528594971,
+     "eta_rain": 4.105945110321045,
+     "outage": 2.777910105052581e-07,
+     "clear_esn0_median": 15.0433349609375
+    },
+    "maxsnr": {
+     "el_median": 70.22726440429688,
+     "el_p05": 47.64820861816406,
+     "range_median_km": 469.43408203125,
+     "range_p95_km": 509.1624755859375,
+     "handovers_per_h": 100.0,
+     "eta_clear": 4.2124409675598145,
+     "eta_rain": 4.202553749084473,
+     "outage": 3.024921772613434e-07,
+     "clear_esn0_median": 15.375761032104492
+    },
+    "random": {
+     "el_median": 35.06220626831055,
+     "el_p05": 25.757753372192383,
+     "range_median_km": 766.7796630859375,
+     "range_p95_km": 972.70947265625,
+     "handovers_per_h": 353.6666666666667,
+     "eta_clear": 3.1247215270996094,
+     "eta_rain": 3.0810444355010986,
+     "outage": 2.867248865723141e-06,
+     "clear_esn0_median": 11.113842010498047
+    },
+    "lowest": {
+     "el_median": 25.197031021118164,
+     "el_p05": 25.01359748840332,
+     "range_median_km": 973.4622192382812,
+     "range_p95_km": 1004.782958984375,
+     "handovers_per_h": 344.0,
+     "eta_clear": 2.4688830375671387,
+     "eta_rain": 2.3792471885681152,
+     "outage": 6.611014125705169e-06,
+     "clear_esn0_median": 9.040871620178223
+    },
+    "longestvis": {
+     "el_median": 44.88945007324219,
+     "el_p05": 26.828662872314453,
+     "range_median_km": 681.103271484375,
+     "range_p95_km": 978.52099609375,
+     "handovers_per_h": 15.125,
+     "eta_clear": 3.3005850315093994,
+     "eta_rain": 3.2645974159240723,
+     "outage": 2.0214623717138883e-06,
+     "clear_esn0_median": 12.142993927001953
+    }
+   },
+   "margins": {
+    "highest": {
+     "full_99.9": 0.9880169061943889,
+     "full_99.99": 2.761428819503635,
+     "median_el_99.9": 0.9788594534620643,
+     "median_el_99.99": 2.7395864599384367
+    },
+    "random": {
+     "full_99.9": 1.5317020565271378,
+     "full_99.99": 4.096093454863876,
+     "median_el_99.9": 1.5427759825251997,
+     "median_el_99.99": 4.159948267042637
+    },
+    "lowest": {
+     "full_99.9": 1.8085739691741765,
+     "full_99.99": 4.779973290860653,
+     "median_el_99.9": 1.8085806048475206,
+     "median_el_99.99": 4.779990306124091
+    },
+    "longestvis": {
+     "full_99.9": 1.3812006334774196,
+     "full_99.99": 3.7263982091099024,
+     "median_el_99.9": 1.29732126602903,
+     "median_el_99.99": 3.556799527723342
+    }
+   }
+  },
+  "Baghdad": {
+   "rules": {
+    "highest": {
+     "el_median": 78.14554595947266,
+     "el_p05": 66.91635131835938,
+     "range_median_km": 487.832275390625,
+     "range_p95_km": 528.2958984375,
+     "handovers_per_h": 144.58333333333334,
+     "eta_clear": 4.117378234863281,
+     "eta_rain": 4.110970973968506,
+     "outage": 3.295565602562261e-07,
+     "clear_esn0_median": 15.04184341430664
+    },
+    "maxsnr": {
+     "el_median": 69.80461120605469,
+     "el_p05": 47.495384216308594,
+     "range_median_km": 466.9924621582031,
+     "range_p95_km": 506.0286560058594,
+     "handovers_per_h": 100.625,
+     "eta_clear": 4.222301006317139,
+     "eta_rain": 4.212484836578369,
+     "outage": 3.5276121671989003e-07,
+     "clear_esn0_median": 15.421056747436523
+    },
+    "random": {
+     "el_median": 34.83934783935547,
+     "el_p05": 25.694597244262695,
+     "range_median_km": 768.2691650390625,
+     "range_p95_km": 972.7171630859375,
+     "handovers_per_h": 353.8333333333333,
+     "eta_clear": 3.1198670864105225,
+     "eta_rain": 3.076763153076172,
+     "outage": 2.8775850431644767e-06,
+     "clear_esn0_median": 11.096985816955566
+    },
+    "lowest": {
+     "el_median": 25.168907165527344,
+     "el_p05": 25.012577056884766,
+     "range_median_km": 981.4835205078125,
+     "range_p95_km": 1006.1984252929688,
+     "handovers_per_h": 344.9166666666667,
+     "eta_clear": 2.4447152614593506,
+     "eta_rain": 2.357027530670166,
+     "outage": 6.470362830840517e-06,
+     "clear_esn0_median": 8.969593048095703
+    },
+    "longestvis": {
+     "el_median": 45.36410140991211,
+     "el_p05": 26.93143653869629,
+     "range_median_km": 673.91650390625,
+     "range_p95_km": 973.7617797851562,
+     "handovers_per_h": 15.0,
+     "eta_clear": 3.3220138549804688,
+     "eta_rain": 3.286245107650757,
+     "outage": 2.003779432249588e-06,
+     "clear_esn0_median": 12.235132217407227
+    }
+   },
+   "margins": {
+    "highest": {
+     "full_99.9": 0.9306950261816382,
+     "full_99.99": 2.671550705563277,
+     "median_el_99.9": 0.9239914314821362,
+     "median_el_99.99": 2.6560880290344357
+    },
+    "random": {
+     "full_99.9": 1.4650145871564746,
+     "full_99.99": 3.9811650314368308,
+     "median_el_99.9": 1.4753297274000943,
+     "median_el_99.99": 4.046287871897221
+    },
+    "lowest": {
+     "full_99.9": 1.730780282523483,
+     "full_99.99": 4.638629124965519,
+     "median_el_99.9": 1.730780282523483,
+     "median_el_99.99": 4.638629124965519
+    },
+    "longestvis": {
+     "full_99.9": 1.3116003409959376,
+     "full_99.99": 3.6031368747353554,
+     "median_el_99.9": 1.2319011054933071,
+     "median_el_99.99": 3.4456266299821436
+    }
+   }
+  },
+  "Rutba": {
+   "rules": {
+    "highest": {
+     "el_median": 78.02323913574219,
+     "el_p05": 66.4996337890625,
+     "range_median_km": 487.292236328125,
+     "range_p95_km": 529.8731079101562,
+     "handovers_per_h": 144.625,
+     "eta_clear": 4.116434097290039,
+     "eta_rain": 4.110933780670166,
+     "outage": 1.19488347405421e-07,
+     "clear_esn0_median": 15.051464080810547
+    },
+    "maxsnr": {
+     "el_median": 69.73535919189453,
+     "el_p05": 47.12664031982422,
+     "range_median_km": 466.79803466796875,
+     "range_p95_km": 506.7655334472656,
+     "handovers_per_h": 101.0,
+     "eta_clear": 4.222213268280029,
+     "eta_rain": 4.2145915031433105,
+     "outage": 1.260789456558457e-07,
+     "clear_esn0_median": 15.424673080444336
+    },
+    "random": {
+     "el_median": 35.054752349853516,
+     "el_p05": 25.68679428100586,
+     "range_median_km": 765.9735107421875,
+     "range_p95_km": 972.1324462890625,
+     "handovers_per_h": 354.3333333333333,
+     "eta_clear": 3.1257693767547607,
+     "eta_rain": 3.090121269226074,
+     "outage": 9.67092394798842e-07,
+     "clear_esn0_median": 11.122978210449219
+    },
+    "lowest": {
+     "el_median": 25.170642852783203,
+     "el_p05": 25.013383865356445,
+     "range_median_km": 979.7708740234375,
+     "range_p95_km": 1004.867919921875,
+     "handovers_per_h": 346.3333333333333,
+     "eta_clear": 2.4496850967407227,
+     "eta_rain": 2.3808298110961914,
+     "outage": 2.214090846847337e-06,
+     "clear_esn0_median": 8.984763145446777
+    },
+    "longestvis": {
+     "el_median": 45.21710968017578,
+     "el_p05": 26.953197479248047,
+     "range_median_km": 677.9180908203125,
+     "range_p95_km": 975.040771484375,
+     "handovers_per_h": 15.083333333333334,
+     "eta_clear": 3.3080215454101562,
+     "eta_rain": 3.278597354888916,
+     "outage": 6.774154396991214e-07,
+     "clear_esn0_median": 12.183710098266602
+    }
+   },
+   "margins": {
+    "highest": {
+     "full_99.9": 0.6240128539502621,
+     "full_99.99": 1.7771274223923683,
+     "median_el_99.9": 0.6187996594235301,
+     "median_el_99.99": 1.7656571790575981
+    },
+    "random": {
+     "full_99.9": 1.0177895659580827,
+     "full_99.99": 2.7206629933789372,
+     "median_el_99.9": 1.0040525277145207,
+     "median_el_99.99": 2.71823508432135
+    },
+    "lowest": {
+     "full_99.9": 1.2285576411522925,
+     "full_99.99": 3.2577741472050548,
+     "median_el_99.9": 1.2285594432614744,
+     "median_el_99.99": 3.2577790087088943
+    },
+    "longestvis": {
+     "full_99.9": 0.9058712446130812,
+     "full_99.99": 2.4429953237995505,
+     "median_el_99.9": 0.825698662083596,
+     "median_el_99.99": 2.282462753355503
+    }
+   }
+  },
+  "Erbil": {
+   "rules": {
+    "highest": {
+     "el_median": 78.49526977539062,
+     "el_p05": 68.05610656738281,
+     "range_median_km": 487.37158203125,
+     "range_p95_km": 524.5885009765625,
+     "handovers_per_h": 156.0,
+     "eta_clear": 4.121773719787598,
+     "eta_rain": 4.116722583770752,
+     "outage": 4.5849322806954255e-07,
+     "clear_esn0_median": 15.050048828125
+    },
+    "maxsnr": {
+     "el_median": 70.14900970458984,
+     "el_p05": 47.801883697509766,
+     "range_median_km": 464.81781005859375,
+     "range_p95_km": 502.8221435546875,
+     "handovers_per_h": 103.45833333333333,
+     "eta_clear": 4.232102870941162,
+     "eta_rain": 4.223967552185059,
+     "outage": 4.785705743162498e-07,
+     "clear_esn0_median": 15.46159839630127
+    },
+    "random": {
+     "el_median": 34.060726165771484,
+     "el_p05": 25.71824836730957,
+     "range_median_km": 782.6021728515625,
+     "range_p95_km": 975.58154296875,
+     "handovers_per_h": 354.875,
+     "eta_clear": 3.092665910720825,
+     "eta_rain": 3.049867868423462,
+     "outage": 3.597107923010692e-06,
+     "clear_esn0_median": 10.936432838439941
+    },
+    "lowest": {
+     "el_median": 25.148300170898438,
+     "el_p05": 25.01090431213379,
+     "range_median_km": 990.29638671875,
+     "range_p95_km": 1006.5256958007812,
+     "handovers_per_h": 352.2083333333333,
+     "eta_clear": 2.4283769130706787,
+     "eta_rain": 2.3526954650878906,
+     "outage": 7.5474704727355894e-06,
+     "clear_esn0_median": 8.891949653625488
+    },
+    "longestvis": {
+     "el_median": 44.92271041870117,
+     "el_p05": 26.800968170166016,
+     "range_median_km": 685.4525146484375,
+     "range_p95_km": 983.0982055664062,
+     "handovers_per_h": 14.875,
+     "eta_clear": 3.2916290760040283,
+     "eta_rain": 3.255680799484253,
+     "outage": 2.5343673085424562e-06,
+     "clear_esn0_median": 12.087705612182617
+    }
+   },
+   "margins": {
+    "highest": {
+     "full_99.9": 0.9247097256593406,
+     "full_99.99": 2.7638751757331192,
+     "median_el_99.9": 0.9202503715641797,
+     "median_el_99.99": 2.7538909879513085
+    },
+    "random": {
+     "full_99.9": 1.4707569172605872,
+     "full_99.99": 4.126210883259773,
+     "median_el_99.9": 1.4947783132083714,
+     "median_el_99.99": 4.219356360845268
+    },
+    "lowest": {
+     "full_99.9": 1.7221243469975889,
+     "full_99.99": 4.7563104797154665,
+     "median_el_99.9": 1.7221243469975889,
+     "median_el_99.99": 4.7563104797154665
+    },
+    "longestvis": {
+     "full_99.9": 1.311731357127428,
+     "full_99.99": 3.729443773627281,
+     "median_el_99.9": 1.233501797541976,
+     "median_el_99.99": 3.571882874239236
+    }
+   }
+  },
+  "Mosul": {
+   "rules": {
+    "highest": {
+     "el_median": 78.59156799316406,
+     "el_p05": 67.8255615234375,
+     "range_median_km": 487.54241943359375,
+     "range_p95_km": 523.9559936523438,
+     "handovers_per_h": 159.125,
+     "eta_clear": 4.123200416564941,
+     "eta_rain": 4.117650508880615,
+     "outage": 4.976690547692788e-07,
+     "clear_esn0_median": 15.047005653381348
+    },
+    "maxsnr": {
+     "el_median": 70.45729064941406,
+     "el_p05": 48.004249572753906,
+     "range_median_km": 465.4351806640625,
+     "range_p95_km": 502.9122314453125,
+     "handovers_per_h": 103.83333333333333,
+     "eta_clear": 4.231784343719482,
+     "eta_rain": 4.222844123840332,
+     "outage": 5.182591046158948e-07,
+     "clear_esn0_median": 15.450069427490234
+    },
+    "random": {
+     "el_median": 34.13429641723633,
+     "el_p05": 25.712787628173828,
+     "range_median_km": 785.564453125,
+     "range_p95_km": 976.1746826171875,
+     "handovers_per_h": 355.4166666666667,
+     "eta_clear": 3.0895464420318604,
+     "eta_rain": 3.04826283454895,
+     "outage": 3.896760233886896e-06,
+     "clear_esn0_median": 10.903617858886719
+    },
+    "lowest": {
+     "el_median": 25.148710250854492,
+     "el_p05": 25.011167526245117,
+     "range_median_km": 990.8800048828125,
+     "range_p95_km": 1006.8701782226562,
+     "handovers_per_h": 352.5833333333333,
+     "eta_clear": 2.427553176879883,
+     "eta_rain": 2.344038486480713,
+     "outage": 8.228142256477929e-06,
+     "clear_esn0_median": 8.886832237243652
+    },
+    "longestvis": {
+     "el_median": 45.10603713989258,
+     "el_p05": 26.83224868774414,
+     "range_median_km": 679.452880859375,
+     "range_p95_km": 979.774169921875,
+     "handovers_per_h": 14.791666666666666,
+     "eta_clear": 3.301194906234741,
+     "eta_rain": 3.2643513679504395,
+     "outage": 2.725569503012863e-06,
+     "clear_esn0_median": 12.164066314697266
+    }
+   },
+   "margins": {
+    "highest": {
+     "full_99.9": 0.9597222064621747,
+     "full_99.99": 2.860741736367345,
+     "median_el_99.9": 0.9525267407298088,
+     "median_el_99.99": 2.843623941298574
+    },
+    "random": {
+     "full_99.9": 1.5186136588454247,
+     "full_99.99": 4.249124864581972,
+     "median_el_99.9": 1.5427654841914773,
+     "median_el_99.99": 4.3420375138521194
+    },
+    "lowest": {
+     "full_99.9": 1.776909010950476,
+     "full_99.99": 4.893299737013876,
+     "median_el_99.9": 1.776909010950476,
+     "median_el_99.99": 4.893299737013876
+    },
+    "longestvis": {
+     "full_99.9": 1.355736453551799,
+     "full_99.99": 3.844226037617773,
+     "median_el_99.9": 1.2806718167848885,
+     "median_el_99.99": 3.698866479098797
+    }
+   }
+  }
+ },
+ "storm_cases": [
+  {
+   "case": "empirical, V=0.2 km (baseline)",
+   "model": "empirical",
+   "visibility_km": 0.2,
+   "rule": "highest",
+   "eta_clear": 4.118257999420166,
+   "eta_rain": 4.112444591522217,
+   "eta_storm": 3.758278592361111,
+   "eta_annual": 4.1120415780739235,
+   "annual_loss_vs_clear_pct": 0.1509478363695963,
+   "storm_fade_median_db": 1.0911048889160155,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "empirical, V=0.05 km",
+   "model": "empirical",
+   "visibility_km": 0.05,
+   "rule": "highest",
+   "eta_clear": 4.118257999420166,
+   "eta_rain": 4.112444591522217,
+   "eta_storm": 2.9346005696759265,
+   "eta_annual": 4.111103383257707,
+   "annual_loss_vs_clear_pct": 0.17372918752215272,
+   "storm_fade_median_db": 4.364419555664062,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "empirical, V=0.05 km, f-scaling ~f",
+   "model": "empirical",
+   "visibility_km": 0.05,
+   "rule": "highest",
+   "eta_clear": 4.118257999420166,
+   "eta_rain": 4.112444591522217,
+   "eta_storm": 3.055112041273148,
+   "eta_annual": 4.111241105131613,
+   "annual_loss_vs_clear_pct": 0.1703850096215591,
+   "storm_fade_median_db": 3.647407960891724,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "empirical, V=0.05 km, f-scaling ~f^2",
+   "model": "empirical",
+   "visibility_km": 0.05,
+   "rule": "highest",
+   "eta_clear": 4.118257999420166,
+   "eta_rain": 4.112444591522217,
+   "eta_storm": 3.265361971828704,
+   "eta_annual": 4.111479706852431,
+   "annual_loss_vs_clear_pct": 0.1645912560283852,
+   "storm_fade_median_db": 3.0481908321380615,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "empirical, V=0.05 km, + rain 1%",
+   "model": "empirical",
+   "visibility_km": 0.05,
+   "rule": "highest",
+   "eta_clear": 4.118257999420166,
+   "eta_rain": 4.112444591522217,
+   "eta_storm": 2.8736383756944446,
+   "eta_annual": 4.111032800342906,
+   "annual_loss_vs_clear_pct": 0.17544308973058226,
+   "storm_fade_median_db": 4.364419555664062,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "empirical, V=0.05 km, + rain 0.1%",
+   "model": "empirical",
+   "visibility_km": 0.05,
+   "rule": "highest",
+   "eta_clear": 4.118257999420166,
+   "eta_rain": 4.112444591522217,
+   "eta_storm": 2.6691971532870378,
+   "eta_annual": 4.110802027835999,
+   "annual_loss_vs_clear_pct": 0.18104673347849698,
+   "storm_fade_median_db": 4.364419555664062,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "empirical, V=0.05 km, + rain 0.01%",
+   "model": "empirical",
+   "visibility_km": 0.05,
+   "rule": "highest",
+   "eta_clear": 4.118257999420166,
+   "eta_rain": 4.112444591522217,
+   "eta_storm": 2.19598466087963,
+   "eta_annual": 4.1102748642878915,
+   "annual_loss_vs_clear_pct": 0.19384737754163406,
+   "storm_fade_median_db": 4.364419555664062,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "empirical, V=0.2 km, storm days x4",
+   "model": "empirical",
+   "visibility_km": 0.2,
+   "rule": "highest",
+   "eta_clear": 4.118257999420166,
+   "eta_rain": 4.112444591522217,
+   "eta_storm": 3.758278592361111,
+   "eta_annual": 4.110832537729044,
+   "annual_loss_vs_clear_pct": 0.1803058888531926,
+   "storm_fade_median_db": 1.0911048889160155,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.0045479452054794514
+  },
+  {
+   "case": "empirical, V=0.2 km, duration 2 h",
+   "model": "empirical",
+   "visibility_km": 0.2,
+   "rule": "highest",
+   "eta_clear": 4.118257999420166,
+   "eta_rain": 4.112444591522217,
+   "eta_storm": 3.758278592361111,
+   "eta_annual": 4.112310253706118,
+   "annual_loss_vs_clear_pct": 0.14442382470659168,
+   "storm_fade_median_db": 1.0911048889160155,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.00037899543378995434
+  },
+  {
+   "case": "empirical, V=0.2 km, duration 11 h",
+   "model": "empirical",
+   "visibility_km": 0.2,
+   "rule": "highest",
+   "eta_clear": 4.118257999420166,
+   "eta_rain": 4.112444591522217,
+   "eta_storm": 3.758278592361111,
+   "eta_annual": 4.111705733533679,
+   "annual_loss_vs_clear_pct": 0.15910285094837903,
+   "storm_fade_median_db": 1.0911048889160155,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.002084474885844749
+  },
+  {
+   "case": "Rayleigh moist, V=0.05 km",
+   "model": "moist",
+   "visibility_km": 0.05,
+   "rule": "highest",
+   "eta_clear": 4.118257999420166,
+   "eta_rain": 4.112444591522217,
+   "eta_storm": 4.109834965578703,
+   "eta_annual": 4.112441413777914,
+   "annual_loss_vs_clear_pct": 0.14123898121660283,
+   "storm_fade_median_db": 0.06607497185468673,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "Rayleigh wet (eps_i=2.6), r=50 um, H=3 km, V=0.05 km",
+   "model": "moist",
+   "visibility_km": 0.05,
+   "rule": "highest",
+   "eta_clear": 4.118257999420166,
+   "eta_rain": 4.112444591522217,
+   "eta_storm": 3.829495662824074,
+   "eta_annual": 4.112122314582878,
+   "annual_loss_vs_clear_pct": 0.1489873834556176,
+   "storm_fade_median_db": 0.912242341041565,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "Rayleigh wet extreme + rain 0.1%",
+   "model": "moist",
+   "visibility_km": 0.05,
+   "rule": "highest",
+   "eta_clear": 4.118257999420166,
+   "eta_rain": 4.112444591522217,
+   "eta_storm": 3.678561896921296,
+   "eta_annual": 4.111950024254332,
+   "annual_loss_vs_clear_pct": 0.1531709564267722,
+   "storm_fade_median_db": 0.912242341041565,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "empirical, V=0.2 km (baseline)",
+   "model": "empirical",
+   "visibility_km": 0.2,
+   "rule": "random",
+   "eta_clear": 3.1105140686035155,
+   "eta_rain": 3.0692119121551515,
+   "eta_storm": 2.569658931898148,
+   "eta_annual": 3.0686461646172427,
+   "annual_loss_vs_clear_pct": 1.3460123652509206,
+   "storm_fade_median_db": 1.879475975036621,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "empirical, V=0.05 km",
+   "model": "empirical",
+   "visibility_km": 0.05,
+   "rule": "random",
+   "eta_clear": 3.1105140686035155,
+   "eta_rain": 3.0692119121551515,
+   "eta_storm": 1.3944983075925927,
+   "eta_annual": 3.067310384046072,
+   "annual_loss_vs_clear_pct": 1.388956410566575,
+   "storm_fade_median_db": 7.517903900146484,
+   "storm_outage": 0.0007638888888888888,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "empirical, V=0.05 km, f-scaling ~f",
+   "model": "empirical",
+   "visibility_km": 0.05,
+   "rule": "random",
+   "eta_clear": 3.1105140686035155,
+   "eta_rain": 3.0692119121551515,
+   "eta_storm": 1.616324500439815,
+   "eta_annual": 3.067562968730786,
+   "annual_loss_vs_clear_pct": 1.3808360587808808,
+   "storm_fade_median_db": 6.282819843292236,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "empirical, V=0.05 km, f-scaling ~f^2",
+   "model": "empirical",
+   "visibility_km": 0.05,
+   "rule": "random",
+   "eta_clear": 3.1105140686035155,
+   "eta_rain": 3.0692119121551515,
+   "eta_storm": 1.8201869363194447,
+   "eta_annual": 3.067794911648808,
+   "annual_loss_vs_clear_pct": 1.3733793197047468,
+   "storm_fade_median_db": 5.250642013549805,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "empirical, V=0.05 km, + rain 1%",
+   "model": "empirical",
+   "visibility_km": 0.05,
+   "rule": "random",
+   "eta_clear": 3.1105140686035155,
+   "eta_rain": 3.0692119121551515,
+   "eta_storm": 1.3189788228703703,
+   "eta_annual": 3.067223349220488,
+   "annual_loss_vs_clear_pct": 1.391754495502516,
+   "storm_fade_median_db": 7.517903900146484,
+   "storm_outage": 0.002476851851851852,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "empirical, V=0.05 km, + rain 0.1%",
+   "model": "empirical",
+   "visibility_km": 0.05,
+   "rule": "random",
+   "eta_clear": 3.1105140686035155,
+   "eta_rain": 3.0692119121551515,
+   "eta_storm": 1.1594972244675925,
+   "eta_annual": 3.067043062491936,
+   "annual_loss_vs_clear_pct": 1.397550538361528,
+   "storm_fade_median_db": 7.517903900146484,
+   "storm_outage": 0.05921296296296297,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "empirical, V=0.05 km, + rain 0.01%",
+   "model": "empirical",
+   "visibility_km": 0.05,
+   "rule": "random",
+   "eta_clear": 3.1105140686035155,
+   "eta_rain": 3.0692119121551515,
+   "eta_storm": 0.7466300714120371,
+   "eta_annual": 3.066581404034038,
+   "annual_loss_vs_clear_pct": 1.4123924084741841,
+   "storm_fade_median_db": 7.517903900146484,
+   "storm_outage": 0.33812499999999995,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "empirical, V=0.2 km, storm days x4",
+   "model": "empirical",
+   "visibility_km": 0.2,
+   "rule": "random",
+   "eta_clear": 3.1105140686035155,
+   "eta_rain": 3.0692119121551515,
+   "eta_storm": 2.569658931898148,
+   "eta_annual": 3.066948922003517,
+   "annual_loss_vs_clear_pct": 1.4005770634420336,
+   "storm_fade_median_db": 1.879475975036621,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.0045479452054794514
+  },
+  {
+   "case": "empirical, V=0.2 km, duration 2 h",
+   "model": "empirical",
+   "visibility_km": 0.2,
+   "rule": "random",
+   "eta_clear": 3.1105140686035155,
+   "eta_rain": 3.0692119121551515,
+   "eta_storm": 2.569658931898148,
+   "eta_annual": 3.069023329642515,
+   "annual_loss_vs_clear_pct": 1.333886876764005,
+   "storm_fade_median_db": 1.879475975036621,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.00037899543378995434
+  },
+  {
+   "case": "empirical, V=0.2 km, duration 11 h",
+   "model": "empirical",
+   "visibility_km": 0.2,
+   "rule": "random",
+   "eta_clear": 3.1105140686035155,
+   "eta_rain": 3.0692119121551515,
+   "eta_storm": 2.569658931898148,
+   "eta_annual": 3.0681747083356528,
+   "annual_loss_vs_clear_pct": 1.3611692258595474,
+   "storm_fade_median_db": 1.879475975036621,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.002084474885844749
+  },
+  {
+   "case": "Rayleigh moist, V=0.05 km",
+   "model": "moist",
+   "visibility_km": 0.05,
+   "rule": "random",
+   "eta_clear": 3.1105140686035155,
+   "eta_rain": 3.0692119121551515,
+   "eta_storm": 3.0453358874305554,
+   "eta_annual": 3.0691847874045113,
+   "annual_loss_vs_clear_pct": 1.3286961668544803,
+   "storm_fade_median_db": 0.1138170301914215,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "Rayleigh wet (eps_i=2.6), r=50 um, H=3 km, V=0.05 km",
+   "model": "moist",
+   "visibility_km": 0.05,
+   "rule": "random",
+   "eta_clear": 3.1105140686035155,
+   "eta_rain": 3.0692119121551515,
+   "eta_storm": 2.6451555626851855,
+   "eta_annual": 3.068732524666591,
+   "annual_loss_vs_clear_pct": 1.3432359737142343,
+   "storm_fade_median_db": 1.5713773727416993,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.0011369863013698629
+  },
+  {
+   "case": "Rayleigh wet extreme + rain 0.1%",
+   "model": "moist",
+   "visibility_km": 0.05,
+   "rule": "random",
+   "eta_clear": 3.1105140686035155,
+   "eta_rain": 3.0692119121551515,
+   "eta_storm": 2.346839804212963,
+   "eta_annual": 3.0683923649154403,
+   "annual_loss_vs_clear_pct": 1.3541717786534886,
+   "storm_fade_median_db": 1.5713773727416993,
+   "storm_outage": 0.0,
+   "storm_fraction": 0.0011369863013698629
+  }
+ ],
+ "E0_sweep": {
+  "8": {
+   "highest": {
+    "eta_clear": 2.4971986770629884,
+    "eta_rain": 2.4426055431365965,
+    "outage": 1.3040140736459607e-06,
+    "weather_loss_pct": 2.186175029957972
+   },
+   "random": {
+    "eta_clear": 1.6469403505325317,
+    "eta_rain": 1.610999059677124,
+    "outage": 2.447950770471423e-05,
+    "weather_loss_pct": 2.1823067753356264
+   },
+   "geometric_loss_pct": 34.04848538244721
+  },
+  "10": {
+   "highest": {
+    "eta_clear": 2.991972541809082,
+    "eta_rain": 2.98694486618042,
+    "outage": 7.761838222254747e-07,
+    "weather_loss_pct": 0.16803882918063345
+   },
+   "random": {
+    "eta_clear": 2.073104810714722,
+    "eta_rain": 2.0406641960144043,
+    "outage": 1.056051369914607e-05,
+    "weather_loss_pct": 1.5648323486902411
+   },
+   "geometric_loss_pct": 30.711101731527627
+  },
+  "12": {
+   "highest": {
+    "eta_clear": 3.6528725624084473,
+    "eta_rain": 3.62820725440979,
+    "outage": 4.972355605263672e-07,
+    "weather_loss_pct": 0.6752304543138739
+   },
+   "random": {
+    "eta_clear": 2.5439380168914796,
+    "eta_rain": 2.5114234924316405,
+    "outage": 5.177305195986619e-06,
+    "weather_loss_pct": 1.2781177939063781
+   },
+   "geometric_loss_pct": 30.357876618225472
+  },
+  "14": {
+   "highest": {
+    "eta_clear": 4.118257999420166,
+    "eta_rain": 4.112444591522217,
+    "outage": 3.365996402011453e-07,
+    "weather_loss_pct": 0.14116181887505702
+   },
+   "random": {
+    "eta_clear": 3.1105140686035155,
+    "eta_rain": 3.0692119121551515,
+    "outage": 2.8411588921168096e-06,
+    "weather_loss_pct": 1.3278241325205402
+   },
+   "geometric_loss_pct": 24.470150509233196
+  },
+  "16": {
+   "highest": {
+    "eta_clear": 4.443785858154297,
+    "eta_rain": 4.442131805419922,
+    "outage": 2.3785860342043754e-07,
+    "weather_loss_pct": 0.03722170210655374
+   },
+   "random": {
+    "eta_clear": 3.6180198192596436,
+    "eta_rain": 3.5827828884124755,
+    "outage": 1.7124195703186472e-06,
+    "weather_loss_pct": 0.9739286296772858
+   },
+   "geometric_loss_pct": 18.58248946400921
+  },
+  "18": {
+   "highest": {
+    "eta_clear": 4.453026294708252,
+    "eta_rain": 4.452982234954834,
+    "outage": 1.7396721333160203e-07,
+    "weather_loss_pct": 0.0009894339377808016
+   },
+   "random": {
+    "eta_clear": 4.079543399810791,
+    "eta_rain": 4.051129341125488,
+    "outage": 1.1048523364711745e-06,
+    "weather_loss_pct": 0.696500953675855
+   },
+   "geometric_loss_pct": 8.38717021144225
+  },
+  "20": {
+   "highest": {
+    "eta_clear": 4.453026294708252,
+    "eta_rain": 4.45301399230957,
+    "outage": 1.3087561164001037e-07,
+    "weather_loss_pct": 0.0002762705151015038
+   },
+   "random": {
+    "eta_clear": 4.348238182067871,
+    "eta_rain": 4.335851192474365,
+    "outage": 7.506855858539179e-07,
+    "weather_loss_pct": 0.2848737597813746
+   },
+   "geometric_loss_pct": 2.353188723922549
+  }
+ },
+ "alt_mapping": {
+  "DVB-S2 ladder": {
+   "highest": {
+    "eta_clear": 4.118257999420166,
+    "eta_rain": 4.112444591522217,
+    "outage": 3.365996402011453e-07,
+    "weather_loss_pct": 0.14116181887505702
+   },
+   "random": {
+    "eta_clear": 3.1105140686035155,
+    "eta_rain": 3.0692119121551515,
+    "outage": 2.8411588921168096e-06,
+    "weather_loss_pct": 1.3278241325205402
+   },
+   "geometric_loss_pct": 24.470150509233196
+  },
+  "Shannon gap 1 dB": {
+   "highest": {
+    "eta_clear": 4.446562957763672,
+    "eta_rain": 4.445051097869873,
+    "outage": 2.9940869303219236e-07,
+    "weather_loss_pct": 0.03400064067818836
+   },
+   "random": {
+    "eta_clear": 3.5459025382995604,
+    "eta_rain": 3.505863904953003,
+    "outage": 2.388981068672894e-06,
+    "weather_loss_pct": 1.1291521104739102
+   },
+   "geometric_loss_pct": 20.25520448083534
+  },
+  "Shannon gap 2 dB": {
+   "highest": {
+    "eta_clear": 4.3641094207763675,
+    "eta_rain": 4.3440217018127445,
+    "outage": 2.9940869303219236e-07,
+    "weather_loss_pct": 0.4602936596408592
+   },
+   "random": {
+    "eta_clear": 3.2632173538208007,
+    "eta_rain": 3.222270679473877,
+    "outage": 2.388981068672894e-06,
+    "weather_loss_pct": 1.2547945756350052
+   },
+   "geometric_loss_pct": 25.22604180625059
+  }
+ },
+ "multiday": {
+  "days": 7,
+  "per_day": [
+   {
+    "highest": {
+     "el_median": 78.17894287109375,
+     "range_median_km": 487.5915466308594,
+     "eta_clear": 4.117801761627197,
+     "eta_rain": 4.1118974685668945
+    },
+    "random": {
+     "el_median": 34.53218307495117,
+     "range_median_km": 775.1107421875,
+     "eta_clear": 3.1049434661865236,
+     "eta_rain": 3.0616305351257322
+    },
+    "geometric_loss_pct": 24.59706304658121,
+    "weather_loss_pct": 0.14338458726505643
+   },
+   {
+    "highest": {
+     "el_median": 78.11432647705078,
+     "range_median_km": 487.51670532226564,
+     "eta_clear": 4.12130708694458,
+     "eta_rain": 4.115451335906982
+    },
+    "random": {
+     "el_median": 34.75393447875977,
+     "range_median_km": 771.7628051757813,
+     "eta_clear": 3.114100694656372,
+     "eta_rain": 3.0725526332855226
+    },
+    "geometric_loss_pct": 24.439003719932025,
+    "weather_loss_pct": 0.14208480256537062
+   },
+   {
+    "highest": {
+     "el_median": 77.97579193115234,
+     "range_median_km": 487.8148132324219,
+     "eta_clear": 4.1191669464111325,
+     "eta_rain": 4.113601779937744
+    },
+    "random": {
+     "el_median": 34.717474365234374,
+     "range_median_km": 768.8294799804687,
+     "eta_clear": 3.115667152404785,
+     "eta_rain": 3.0742002010345457
+    },
+    "geometric_loss_pct": 24.36171699427374,
+    "weather_loss_pct": 0.13510417387276283
+   },
+   {
+    "highest": {
+     "el_median": 78.03978881835937,
+     "range_median_km": 487.5002075195313,
+     "eta_clear": 4.12049617767334,
+     "eta_rain": 4.115323066711426
+    },
+    "random": {
+     "el_median": 34.54629135131836,
+     "range_median_km": 775.14853515625,
+     "eta_clear": 3.1086604595184326,
+     "eta_rain": 3.067866086959839
+    },
+    "geometric_loss_pct": 24.55616203789918,
+    "weather_loss_pct": 0.12554582600863962
+   },
+   {
+    "highest": {
+     "el_median": 78.10534057617187,
+     "range_median_km": 487.51227416992185,
+     "eta_clear": 4.117836856842041,
+     "eta_rain": 4.113036251068115
+    },
+    "random": {
+     "el_median": 34.494414520263675,
+     "range_median_km": 773.7880859375,
+     "eta_clear": 3.1072504043579103,
+     "eta_rain": 3.0656043529510497
+    },
+    "geometric_loss_pct": 24.5416826265222,
+    "weather_loss_pct": 0.11658076657286671
+   },
+   {
+    "highest": {
+     "el_median": 78.01122283935547,
+     "range_median_km": 487.43670043945315,
+     "eta_clear": 4.120675563812256,
+     "eta_rain": 4.115654373168946
+    },
+    "random": {
+     "el_median": 34.69271621704102,
+     "range_median_km": 770.6991455078125,
+     "eta_clear": 3.1154128074645997,
+     "eta_rain": 3.0736295223236083
+    },
+    "geometric_loss_pct": 24.395581277397003,
+    "weather_loss_pct": 0.12185357875311158
+   },
+   {
+    "highest": {
+     "el_median": 77.96470336914062,
+     "range_median_km": 487.5382995605469,
+     "eta_clear": 4.1215461730957035,
+     "eta_rain": 4.116671752929688
+    },
+    "random": {
+     "el_median": 34.64559326171875,
+     "range_median_km": 772.0357177734375,
+     "eta_clear": 3.116590166091919,
+     "eta_rain": 3.074408006668091
+    },
+    "geometric_loss_pct": 24.38298553013564,
+    "weather_loss_pct": 0.11826678535920934
+   }
+  ]
+ }
+}

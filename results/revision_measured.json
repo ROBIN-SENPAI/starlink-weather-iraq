@@ -1,0 +1,148 @@
+{
+ "targets_pct": [
+  17.0,
+  38.0
+ ],
+ "sites": {
+  "Basrah": {
+   "highest": {
+    "eta_clear": 4.112503366087963,
+    "fade_for_17pct_db": 2.5500000000000003,
+    "year_fraction_for_17pct": 0.00012113254971693836,
+    "fade_for_38pct_db": 5.9,
+    "year_fraction_for_38pct": 1.0909910055694596e-05,
+    "loss_at_p1_pct": 0.8916252242728825,
+    "fade_at_p1_median_db": 0.3534582263904681,
+    "loss_at_p0.1_pct": 7.118413674298517,
+    "fade_at_p0.1_median_db": 0.9798895127498024,
+    "loss_at_p0.01_pct": 19.085404940312053,
+    "fade_at_p0.01_median_db": 2.7422728859707908
+   },
+   "random": {
+    "eta_clear": 3.124721701041667,
+    "fade_for_17pct_db": 1.9000000000000001,
+    "year_fraction_for_17pct": 0.000614017257578064,
+    "fade_for_38pct_db": 4.7,
+    "year_fraction_for_38pct": 6.996149819296814e-05,
+    "loss_at_p1_pct": 5.573409136258839,
+    "fade_at_p1_median_db": 0.6007819316991678,
+    "loss_at_p0.1_pct": 13.792926471595552,
+    "fade_at_p0.1_median_db": 1.5410449239454433,
+    "loss_at_p0.01_pct": 32.79643587512781,
+    "fade_at_p0.01_median_db": 4.155874301082754
+   }
+  },
+  "Baghdad": {
+   "highest": {
+    "eta_clear": 4.117378103819444,
+    "fade_for_17pct_db": 2.5500000000000003,
+    "year_fraction_for_17pct": 0.00011151280770282876,
+    "fade_for_38pct_db": 5.9,
+    "year_fraction_for_38pct": 1.089104730950503e-05,
+    "loss_at_p1_pct": 0.8255210125226728,
+    "fade_at_p1_median_db": 0.33902440015678426,
+    "loss_at_p0.1_pct": 6.6712099385216765,
+    "fade_at_p0.1_median_db": 0.9236416164441212,
+    "loss_at_p0.01_pct": 18.248735210418907,
+    "fade_at_p0.01_median_db": 2.6551779561920297
+   },
+   "random": {
+    "eta_clear": 3.119867075578704,
+    "fade_for_17pct_db": 1.9000000000000001,
+    "year_fraction_for_17pct": 0.0005587859136897559,
+    "fade_for_38pct_db": 4.7,
+    "year_fraction_for_38pct": 6.545063417438466e-05,
+    "loss_at_p1_pct": 5.427352595091132,
+    "fade_at_p1_median_db": 0.581841950717946,
+    "loss_at_p0.1_pct": 13.369545843060218,
+    "fade_at_p0.1_median_db": 1.4796533689108744,
+    "loss_at_p0.01_pct": 32.07116113448981,
+    "fade_at_p0.01_median_db": 4.056406946399088
+   }
+  },
+  "Rutba": {
+   "highest": {
+    "eta_clear": 4.116434298958333,
+    "fade_for_17pct_db": 2.5500000000000003,
+    "year_fraction_for_17pct": 4.067227533726098e-05,
+    "fade_for_38pct_db": 5.9,
+    "year_fraction_for_38pct": 3.369425552996735e-06,
+    "loss_at_p1_pct": 0.5548401436318346,
+    "fade_at_p1_median_db": 0.2503497329946147,
+    "loss_at_p0.1_pct": 2.6850335955491786,
+    "fade_at_p0.1_median_db": 0.6187622466619874,
+    "loss_at_p0.01_pct": 10.602207315444558,
+    "fade_at_p0.01_median_db": 1.7655623443117259
+   },
+   "random": {
+    "eta_clear": 3.1257696605324075,
+    "fade_for_17pct_db": 1.9000000000000001,
+    "year_fraction_for_17pct": 0.0002349405735450253,
+    "fade_for_38pct_db": 4.7,
+    "year_fraction_for_38pct": 2.3222048052844797e-05,
+    "loss_at_p1_pct": 4.183303244066884,
+    "fade_at_p1_median_db": 0.43446298087909374,
+    "loss_at_p0.1_pct": 9.15915944103279,
+    "fade_at_p0.1_median_db": 1.002764425739989,
+    "loss_at_p0.01_pct": 22.628135304065545,
+    "fade_at_p0.01_median_db": 2.715112825310151
+   }
+  },
+  "Erbil": {
+   "highest": {
+    "eta_clear": 4.1217736337962965,
+    "fade_for_17pct_db": 2.5500000000000003,
+    "year_fraction_for_17pct": 0.00011980414046079562,
+    "fade_for_38pct_db": 5.95,
+    "year_fraction_for_38pct": 1.29393565870428e-05,
+    "loss_at_p1_pct": 0.6528227317204327,
+    "fade_at_p1_median_db": 0.32509572020016947,
+    "loss_at_p0.1_pct": 6.55521528609688,
+    "fade_at_p0.1_median_db": 0.9190374885691099,
+    "loss_at_p0.01_pct": 19.026970221453634,
+    "fade_at_p0.01_median_db": 2.75068148568715
+   },
+   "random": {
+    "eta_clear": 3.0926658079861107,
+    "fade_for_17pct_db": 1.85,
+    "year_fraction_for_17pct": 0.0006095155276353017,
+    "fade_for_38pct_db": 4.65,
+    "year_fraction_for_38pct": 7.448422170188981e-05,
+    "loss_at_p1_pct": 5.499494128911075,
+    "fade_at_p1_median_db": 0.5654670123933458,
+    "loss_at_p0.1_pct": 13.761265104234973,
+    "fade_at_p0.1_median_db": 1.4931482245517862,
+    "loss_at_p0.01_pct": 33.255432509178426,
+    "fade_at_p0.01_median_db": 4.215469022945797
+   }
+  },
+  "Mosul": {
+   "highest": {
+    "eta_clear": 4.123200723842592,
+    "fade_for_17pct_db": 2.5500000000000003,
+    "year_fraction_for_17pct": 0.00012946574363206063,
+    "fade_for_38pct_db": 5.9,
+    "year_fraction_for_38pct": 1.4654359825723747e-05,
+    "loss_at_p1_pct": 0.7156848359897731,
+    "fade_at_p1_median_db": 0.337243966035257,
+    "loss_at_p0.1_pct": 6.822372681616865,
+    "fade_at_p0.1_median_db": 0.9535665470487227,
+    "loss_at_p0.01_pct": 19.572488485818955,
+    "fade_at_p0.01_median_db": 2.846369976789811
+   },
+   "random": {
+    "eta_clear": 3.0895464854166668,
+    "fade_for_17pct_db": 1.85,
+    "year_fraction_for_17pct": 0.0006524128023931678,
+    "fade_for_38pct_db": 4.65,
+    "year_fraction_for_38pct": 8.009556079007444e-05,
+    "loss_at_p1_pct": 5.527024279486455,
+    "fade_at_p1_median_db": 0.5837557233167372,
+    "loss_at_p0.1_pct": 14.025059672666053,
+    "fade_at_p0.1_median_db": 1.5390536030087996,
+    "loss_at_p0.01_pct": 34.0691507814212,
+    "fade_at_p0.01_median_db": 4.33321457248992
+   }
+  }
+ }
+}
