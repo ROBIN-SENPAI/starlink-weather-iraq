@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Uplink availability margins from the full elevation distribution (14.25 GHz) and the new Fig. 1 (serving elevation, five rules)."""
+"""Uplink availability margins from the full elevation distribution (14.25 GHz) and Fig. 1 (serving elevation, five rules)."""
 import json, os, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))

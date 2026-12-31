@@ -118,7 +118,6 @@ def fig_eta():
 
 
 if __name__ == "__main__":
-    fig_elevation()
     fig_rain()
     fig_dust()
     fig_eta()

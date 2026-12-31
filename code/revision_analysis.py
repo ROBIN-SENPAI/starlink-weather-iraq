@@ -3,7 +3,7 @@
 
  A  selection rules: highest elevation, maximum link margin (shortest range), random, lowest elevation (true worst case),
     and a handover-limited "longest visibility" rule -> elevation, range, spectral efficiency, handovers per hour
- B  annual availability margins derived from the full elevation-dependent outage distribution (replaces Table 3 logic)
+ B  annual availability margins derived from the full elevation-dependent outage distribution
  C  joint rain + dust storm sensitivity and dust/storm-parameter sensitivity (visibility, frequency scaling, occurrence, duration, humidity)
  D  link level E0 sweep and alternative (Shannon-gap) spectral-efficiency mapping instead of the DVB-S2 ladder
  E  representativeness of the one-day geometry (seven days from the same TLE epoch, run extend_geometry.py first)
